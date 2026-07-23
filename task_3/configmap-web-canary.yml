@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: config-map-html-canary
+data:
+  index.html: |
+      <!DOCTYPE html>
+      <html lang="en">
+      <head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Nginx version 2 canary</title>
+          <style>
+              body {
+                  margin: 0;
+                  height: 100vh;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  font-family: Arial, sans-serif;
+                  background-color: #f5f5f5;
+              }
+              h1 {
+                  color: #333;
+              }
+          </style>
+      </head>
+      <body>
+          <h1>Nginx version 2 canary</h1>
+      </body>
+      </html>
+
